@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewHeaven Commerce - Trust Flow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sim-controls">
+        <label>
+            <input type="checkbox" id="networkToggle" checked>
+            Network Status: <span id="networkLabel">Online</span>
+        </label>
+    </div>
+
+    <div class="app-container">
+        
+        <header>
+            <div class="brand">
+                <h1>NewHeaven</h1>
+                <span class="subtitle">Commerce & Trust</span>
+            </div>
+        </header>
+
+        <section id="screen-browse" class="screen active">
+            <div class="section-header">
+                <h2>Local Merchants</h2>
+                <span class="info-pill">Reputation = Weight</span>
+            </div>
+            <div class="service-list" id="serviceList">
+                </div>
+        </section>
+
+        <section id="screen-orders" class="screen hidden">
+            <button class="back-btn" id="backBtn" onclick="returnToBrowse()">← Return to Market</button>
+            <h2>Transaction Status</h2>
+            
+            <div id="order-card-container">
+                </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
